@@ -124,6 +124,11 @@ def process_image(args, image_path, detector, output_folder, estimation_data):
 
         # 4. Resolve to (at most) one Left and one Right hand for this person
         best_landmarks, best_score = select_best_hands(detection_result)
+        
+        custom_landmark_style = mp_drawing.DrawingSpec(
+            circle_radius=2,
+            thickness=0,
+        )
 
         person_hands = {'Left': None, 'Right': None}
         for label, hand_landmarks in best_landmarks.items():
@@ -142,7 +147,7 @@ def process_image(args, image_path, detector, output_folder, estimation_data):
                 crop_resized,
                 hand_landmarks_proto,
                 mp_hands.HAND_CONNECTIONS,
-                mp_drawing_styles.get_default_hand_landmarks_style(),
+                custom_landmark_style,
                 mp_drawing_styles.get_default_hand_connections_style(),
             )
 
