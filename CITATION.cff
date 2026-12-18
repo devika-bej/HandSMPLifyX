@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "HandSMPLifyX: Rethinking Hand Optimization for Sign Language Mesh Recovery"
+authors:
+  - family-names: Bej
+    given-names: Devika
+    affiliation: "International Institute of Information Technology, Hyderabad"
+  - family-names: Mahipal
+    given-names: Chetan
+    affiliation: "International Institute of Information Technology, Hyderabad"
+  - family-names: Namboodiri
+    given-names: Vinay P.
+    affiliation: "University of Bath"
+  - family-names: Jawahar
+    given-names: C. V.
+    affiliation: "International Institute of Information Technology, Hyderabad"
+repository-code: "https://github.com/devika-bej/HandSMPLifyX"
+license: CC-BY-NC-4.0
+keywords:
+  - human mesh recovery
+  - sign language
+  - SMPL-X
+  - MediaPipe
+  - PCA
+  - optimization
+preferred-citation:
+  type: conference-paper
+  title: "Rethinking Hand Optimization for Sign Language Mesh Recovery"
+  authors:
+    - family-names: Bej
+      given-names: Devika
+    - family-names: Mahipal
+      given-names: Chetan
+    - family-names: Namboodiri
+      given-names: Vinay P.
+    - family-names: Jawahar
+      given-names: C. V.
+  collection-title: "Proceedings of the Indian Conference on Computer Vision, Graphics and Image Processing (ICVGIP 2026)"
+  conference:
+    name: "ICVGIP 2026"
+    city: Kolkata
+    country: IN
+    date-start: 2026-12-21
+    date-end: 2026-12-24
+  publisher:
+    name: ACM
+  year: 2026
